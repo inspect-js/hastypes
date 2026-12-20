@@ -28,6 +28,18 @@ hasTypes('react@19').then(x => assert.equal(x, '@types/react'));
 hasTypes('mdpdf@1').then(x => assert.equal(x, false));
 ```
 
+## Options
+
+### `before`
+
+npm’s [`before`](https://docs.npmjs.com/cli/using-npm/config#before) option, as a date string (`--before=<date>` on the command line). Only versions published on or before this date are considered when resolving a tag or range, and when looking up the matching `@types` package.
+
+An exact version (eg, `foo@1.2.3`) has already been chosen, so it is always inspected, even if it was published after `before`; its `@types` lookup is still limited to `before`.
+
+```mjs
+hasTypes('lodash@4.17.23', { before: '2025-10-31' }).then(x => assert.equal(x, '@types/lodash@^4.17.20'));
+```
+
 ## Tests
 Simply clone the repo, `npm install`, and run `npm test`
 

@@ -66,18 +66,25 @@ export default async function hasTypes(specifier, { before } = {}) {
 		registry,
 		name,
 		fetchSpec,
+		type,
 	} = npa(specifier);
 	if (!registry) {
 		throw new $TypeError('specifier must be a registry package');
 	}
 
+	/*
+	 * an exact version was already chosen, so `before` must not reject it; it still pins how a tag or
+	 * range resolves, and always pins the `@types` lookup
+	 */
+	const packageDate = type === 'version' ? false : date;
+
 	const { name: tmpdir, removeCallback } = dirSync({ unsafeCleanup: true });
 
-	const pExtract = extract(specifier, tmpdir, { before: date }).catch(() => null);
+	const pExtract = extract(specifier, tmpdir, { before: packageDate }).catch(() => null);
 
 	try {
 		// `fullMetadata` is required: a plain manifest omits `main`/`types` (they aren't install metadata)
-		const { main, types } = await manifest(specifier, { before: date, fullMetadata: true });
+		const { main, types } = await manifest(specifier, { before: packageDate, fullMetadata: true });
 
 		// don't bother supporting typings
 		if (types) {

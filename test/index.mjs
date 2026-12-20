@@ -46,3 +46,18 @@ test('an unresolvable specifier rejects cleanly instead of crashing', async (t) 
 
 	t.end();
 });
+
+test('`before` pins tag and range resolution, but not an exact version', async (t) => {
+	// every `pargs@1.8.x`, and `lodash@4.17.23`, were published after `before`; `@types/lodash` was at 4.17.20
+	t.equal(await hasTypes('pargs@1.8.1', { before }), true, 'an exact version published after `before` still resolves');
+	t.equal(
+		await hasTypes('lodash@4.17.23', { before }),
+		'@types/lodash@^4.17.20',
+		'an exact version published after `before` still resolves, with the `@types` lookup pinned to `before`',
+	);
+
+	const error = await hasTypes('pargs@1.8', { before }).then(() => null, (e) => e);
+	t.equal(error && error.code, 'ETARGET', 'a range whose only matches were published after `before` rejects');
+
+	t.end();
+});
