@@ -43,18 +43,14 @@ hasTypes('lodash@4.17.23', { before: '2025-10-31' }).then(x => assert.equal(x, '
 ## Tests
 Simply clone the repo, `npm install`, and run `npm test`
 
-[package-url]: https://npmjs.org/package/hastypes
-[npm-version-svg]: https://versionbadg.es/inspect-js/has-types.svg
-[deps-svg]: https://david-dm.org/inspect-js/has-types.svg
-[deps-url]: https://david-dm.org/inspect-js/has-types
-[dev-deps-svg]: https://david-dm.org/inspect-js/has-types/dev-status.svg
-[dev-deps-url]: https://david-dm.org/inspect-js/has-types#info=devDependencies
+[package-url]: https://npmjs.com/package/hastypes
+[npm-version-svg]: https://versionbadg.es/inspect-js/hastypes.svg
 [npm-badge-png]: https://nodei.co/npm/hastypes.png?downloads=true&stars=true
 [license-image]: https://img.shields.io/npm/l/hastypes.svg
 [license-url]: LICENSE
 [downloads-image]: https://img.shields.io/npm/dm/hastypes.svg
 [downloads-url]: https://npm-stat.com/charts.html?package=hastypes
-[codecov-image]: https://codecov.io/gh/inspect-js/has-types/branch/main/graphs/badge.svg
-[codecov-url]: https://app.codecov.io/gh/inspect-js/has-types/
+[codecov-image]: https://codecov.io/gh/inspect-js/hastypes/branch/main/graphs/badge.svg
+[codecov-url]: https://app.codecov.io/gh/inspect-js/hastypes/
 [actions-image]: https://img.shields.io/github/check-runs/inspect-js/hastypes/main
-[actions-url]: https://github.com/inspect-js/has-types/actions
+[actions-url]: https://github.com/inspect-js/hastypes/actions
