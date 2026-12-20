@@ -5,6 +5,17 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [v4.0.6](https://github.com/inspect-js/hastypes/compare/v4.0.5...v4.0.6) - 2026-12-19
+
+### Commits
+
+- [Fix] `before`: never filter out an exact version; still pin tags, ranges, and the `@types` lookup [`e792525`](https://github.com/inspect-js/hastypes/commit/e792525c22d8a4c662fd25cb26a5f6349c9780be)
+- [readme] update badges [`b098583`](https://github.com/inspect-js/hastypes/commit/b09858384810ce3232ea86b266e26ea55d6ea7f3)
+- [Dev Deps] update `@arethetypeswrong/cli`, `@types/node`, `eslint`, `safe-publish-latest`, `tape` [`bd55fd8`](https://github.com/inspect-js/hastypes/commit/bd55fd880c62e0528df245d7322bbb9b55ea7e3c)
+- [actions] set least-privilege `cache-mode` [`c9eea8a`](https://github.com/inspect-js/hastypes/commit/c9eea8a307ee5ea5c1df3b971f4efa5106e2cbad)
+- [Deps] update `pacote` [`291c107`](https://github.com/inspect-js/hastypes/commit/291c10779c7a91978db5b52d615f271c3c6d9901)
+- [meta] npmignore the eslint config [`cb9aaf3`](https://github.com/inspect-js/hastypes/commit/cb9aaf38ab38db18d2c9d414b737ea3c26d39184)
+
 ## [v4.0.5](https://github.com/inspect-js/hastypes/compare/v4.0.4...v4.0.5) - 2026-11-12
 
 ### Commits
