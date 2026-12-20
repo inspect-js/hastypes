@@ -48,7 +48,7 @@
 		"get-dep-tree": "^3.1.0",
 		"mock-property": "^1.1.2",
 		"npm-package-arg": "^14.0.0",
-		"pacote": "^22.0.1",
+		"pacote": "^22.0.2",
 		"pargs": "^1.8.1",
 		"safe-regex-test": "^1.1.0",
 		"semver": "^7.8.6",
